@@ -44,4 +44,4 @@ jobs:
           gh release create "$tag" Linux/packages/xtool-x86_64.AppImage \
             --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
             --title "xtool $tag" \
-            --notes "xtool 1.23.0 plus a fix: skip re-registering devices already on the team (a free team at its device limit returns 403 otherwise; same fix as upstream PR #312). Built by GitHub Actions from $GITHUB_SHA."
+            --notes "xtool 1.23.0 plus two fixes: skip re-registering devices already on the team (a free team at its device limit returns 403 otherwise; same fix as upstream PR #312), and upstream PR #539 (anisette from ani.sidestore.io, since mac-ani.jkcoxson.com stopped returning X-Apple-I-MD-M in Dec 2026; override with XTL_OMNISETTE_URL). Built by GitHub Actions from $GITHUB_SHA."
